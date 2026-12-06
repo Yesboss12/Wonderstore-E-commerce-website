@@ -1,0 +1,101 @@
+:root {
+  --bg: #f4efe7;
+  --bg-soft: #faf6f0;
+  --surface: rgba(255, 251, 246, 0.94);
+  --surface-strong: rgba(255, 249, 242, 0.98);
+  --surface-dark: #23303b;
+  --text: #635a51;
+  --text-h: #24303a;
+  --text-m: #85776a;
+  --border: rgba(75, 58, 46, 0.12);
+  --accent: #9f6238;
+  --accent-strong: #744323;
+  --accent-soft: rgba(159, 98, 56, 0.1);
+  --olive: #51614f;
+  --success: #2f7d57;
+  --danger: #a24a3b;
+  --shadow: 0 24px 48px rgba(58, 41, 24, 0.1);
+  --shadow-soft: 0 12px 24px rgba(58, 41, 24, 0.06);
+  --sans: "Segoe UI", "Gill Sans", serif;
+  --heading: "Georgia", "Times New Roman", serif;
+  --mono: "Cascadia Code", Consolas, monospace;
+  font: 18px/1.55 var(--sans);
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(159, 98, 56, 0.06), transparent 30%),
+    radial-gradient(circle at top right, rgba(81, 97, 79, 0.06), transparent 28%),
+    linear-gradient(180deg, #f7f2ea 0%, #f3ece3 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background: inherit;
+}
+
+#root {
+  width: min(1460px, calc(100% - 28px));
+  margin: 16px auto 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+  letter-spacing: -0.03em;
+}
+
+h1 {
+  font-size: clamp(3rem, 7vw, 5.6rem);
+  line-height: 0.92;
+}
+
+h2 {
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  line-height: 1;
+}
+
+h3 {
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  line-height: 1.15;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+}
+
